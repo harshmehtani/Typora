@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-design="midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>typora — Typing Test</title>
+  <meta name="theme-color" content="#0b0b0c" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f5c518'/%3E%3Crect x='9' y='9' width='46' height='46' rx='11' fill='none' stroke='%231a1405' stroke-opacity='0.24' stroke-width='3'/%3E%3Cpath d='M18 22h19v5.5h-6.5V44h-6V27.5H18V22z' fill='%231a1405'/%3E%3Crect x='40.5' y='21' width='4.5' height='23' rx='2.25' fill='%231a1405'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand" id="brandLink">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="3" width="30" height="30" rx="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2"/>
+            <path d="M9.5 12.5h11v3.2h-3.8V25h-3.4v-9.3H9.5v-3.2z" fill="currentColor"/>
+            <rect x="23" y="12" width="2.6" height="13" rx="1.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">typora</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#" class="nav-link active" id="navTest"><span class="dot"></span>Test</a>
+        <a href="#" class="nav-link" id="navHistory"><span class="dot"></span>History</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="settingsBtn" aria-label="Open settings" title="Settings">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+        <button class="icon-btn" id="designBtn" aria-label="Choose website design" title="Choose design">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.7 1.7 0 0 1 1.2-2.9H18a3 3 0 0 0 3-3c0-4.8-4-8.7-9-8.7Z"/><circle cx="7.5" cy="10" r="1"/><circle cx="10" cy="6.8" r="1"/><circle cx="15" cy="7.2" r="1"/></svg>
+        </button>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <!-- ===== TEST SCREEN ===== -->
+    <section class="screen active" id="testScreen">
+      <div class="config-bar">
+        <div class="pillbox">
+          <span class="config-label">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Time</span>
+          </span>
+          <div class="pill-group" id="configPills"></div>
+        </div>
+      </div>
+
+      <div class="test-area">
+        <div class="stats-row">
+          <div class="timer-block">
+            <div class="mini-label">Time remaining <span class="label-dot"></span> <span id="focusStatus">Focused</span></div>
+            <div class="timer-wrap">
+              <div class="timer" id="timer">00:30</div>
+              <div class="timer-track"><div class="timer-fill" id="timerFill"></div></div>
+            </div>
+          </div>
+          <div class="live-stats">
+            <div class="stat"><div class="mini-label">Raw WPM</div><div class="stat-value" id="liveWpm">0</div></div>
+            <div class="stat"><div class="mini-label">Actual WPM</div><div class="stat-value" id="liveNetWpm">0</div></div>
+            <div class="stat"><div class="mini-label">Accuracy</div><div class="stat-value" id="liveAcc">100%</div></div>
+            <div class="stat"><div class="mini-label">Correct</div><div class="stat-value" id="liveCorrect">0</div></div>
+            <div class="stat"><div class="mini-label">Incorrect</div><div class="stat-value is-error" id="liveIncorrect">0</div></div>
+          </div>
+        </div>
+
+        <div class="typing-box" id="typingBox">
+          <input id="hiddenInput" class="hidden-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" inputmode="text" aria-label="Typing input" />
+          <div class="words-viewport" id="wordsViewport">
+            <div class="words" id="words"></div>
+            <div class="caret" id="caret"></div>
+          </div>
+        </div>
+
+        <div class="test-actions">
+          <button class="restart-btn" id="restartBtn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            Restart test
+          </button>
+          <div class="kbd-hint"><kbd>Tab</kbd><span>+</span><kbd>Enter</kbd></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESULTS SCREEN ===== -->
+    <section class="screen" id="resultsScreen">
+      <div class="results-head">
+        <div class="meta-label"><span class="label-dot"></span><span id="resultMeta">30s test / english</span></div>
+        <h1 class="results-title">Test complete</h1>
+      </div>
+
+      <div class="results-stats">
+        <div class="result-stat"><div class="mini-label">Raw WPM</div><div class="result-value is-accent" id="finalWpm">0</div></div>
+        <div class="result-stat"><div class="mini-label">Actual WPM</div><div class="result-value" id="finalNetWpm">0</div></div>
+        <div class="result-stat"><div class="mini-label">Accuracy</div><div class="result-value" id="finalAcc">0%</div></div>
+        <div class="result-stat"><div class="mini-label">Correct characters</div><div class="result-value" id="finalCorrect">0</div></div>
+        <div class="result-stat"><div class="mini-label">Incorrect characters</div><div class="result-value is-error" id="finalIncorrect">0</div></div>
+        <div class="result-stat"><div class="mini-label">Correct words</div><div class="result-value" id="finalCorrectWords">0</div></div>
+        <div class="result-stat"><div class="mini-label">Incorrect words</div><div class="result-value is-error" id="finalIncorrectWords">0</div></div>
+        <div class="result-stat"><div class="mini-label">Test duration</div><div class="result-value" id="finalDuration">30s</div></div>
+      </div>
+      <div class="word-summary-grid">
+        <div class="chart-card"><div class="chart-head"><h2>Correctly typed words</h2></div><div id="correctWordSummary" class="word-summary correct-summary"></div></div>
+        <div class="chart-card"><div class="chart-head"><h2>Incorrectly typed words</h2></div><div id="incorrectWordSummary" class="word-summary incorrect-summary"></div></div>
+      </div>
+      <p class="result-date" id="resultDate"></p>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <h2>WPM over time</h2>
+          <div class="legend">
+            <span class="legend-item"><span class="legend-line"></span>Actual WPM</span>
+            <span class="legend-item"><span class="legend-line is-raw"></span>Raw WPM</span>
+          </div>
+        </div>
+        <div class="chart-wrap"><canvas id="wpmChart"></canvas></div>
+      </div>
+
+      <div class="results-actions">
+        <button class="btn btn-primary" id="tryAgainBtn">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          Try Again
+        </button>
+        <button class="btn btn-ghost" id="backToTestBtn">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to Test
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" id="historyScreen">
+      <div class="results-head">
+        <div class="meta-label"><span class="label-dot"></span>Practice history</div>
+        <h1 class="results-title">Your results</h1>
+      </div>
+      <div class="history-actions">
+        <button class="btn btn-ghost" id="exportCsvBtn">Export CSV</button>
+        <button class="btn btn-ghost is-error" id="clearHistoryBtn">Clear all history</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+      <div id="historyDetail" class="history-detail" hidden></div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>A quieter way to practice typing.</p>
+      <div class="lang">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>English</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SETTINGS MODAL ===== -->
+  <div class="modal-overlay" id="settingsModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-head">
+        <h2 id="settingsTitle">Test settings</h2>
+        <button class="modal-close" id="settingsClose" aria-label="Close settings">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="modal-sub">Choose a duration and what appears in the passage.</p>
+
+      <div class="modal-section-title">Duration</div>
+      <div class="pillbox" id="modalPills"></div>
+
+      <div class="setting-row">
+        <div class="setting-info">
+          <h3>Punctuation</h3>
+          <p>Include commas, periods, and other marks.</p>
+        </div>
+        <button class="switch" id="punctuationToggle" role="switch" aria-checked="false" aria-label="Toggle punctuation"></button>
+      </div>
+
+      <div class="setting-row">
+        <div class="setting-info">
+          <h3>Numbers</h3>
+          <p>Mix digits into the test passage.</p>
+        </div>
+        <button class="switch" id="numbersToggle" role="switch" aria-checked="false" aria-label="Toggle numbers"></button>
+      </div>
+
+      <div class="modal-foot">
+        <button class="btn-done" id="settingsDone">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DESIGN PRESETS ===== -->
+  <div class="modal-overlay" id="designModal">
+    <div class="modal design-modal" role="dialog" aria-modal="true" aria-labelledby="designTitle">
+      <div class="modal-head">
+        <h2 id="designTitle">Choose your design</h2>
+        <button class="modal-close" id="designClose" aria-label="Close design chooser">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="modal-sub">Pick a look for the whole typing experience. Your choice is saved on this device.</p>
+      <div class="design-grid" id="designGrid">
+        <button class="design-option" type="button" data-design="midnight" aria-pressed="false"><span class="design-preview preview-midnight"><i></i><i></i><i></i></span><span class="design-option-name">Midnight</span><span class="design-option-note">Charcoal · amber</span></button>
+        <button class="design-option" type="button" data-design="paper" aria-pressed="false"><span class="design-preview preview-paper"><i></i><i></i><i></i></span><span class="design-option-name">Paper</span><span class="design-option-note">Warm · editorial</span></button>
+        <button class="design-option" type="button" data-design="ocean" aria-pressed="false"><span class="design-preview preview-ocean"><i></i><i></i><i></i></span><span class="design-option-name">Ocean</span><span class="design-option-note">Deep blue · cyan</span></button>
+        <button class="design-option" type="button" data-design="forest" aria-pressed="false"><span class="design-preview preview-forest"><i></i><i></i><i></i></span><span class="design-option-name">Forest</span><span class="design-option-note">Evergreen · mint</span></button>
+        <button class="design-option" type="button" data-design="rose" aria-pressed="false"><span class="design-preview preview-rose"><i></i><i></i><i></i></span><span class="design-option-name">Rose</span><span class="design-option-note">Blush · berry</span></button>
+        <button class="design-option" type="button" data-design="violet" aria-pressed="false"><span class="design-preview preview-violet"><i></i><i></i><i></i></span><span class="design-option-name">Violet</span><span class="design-option-note">Twilight · lilac</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CLEAR HISTORY CONFIRMATION MODAL ===== -->
+  <div class="modal-overlay" id="confirmClearModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirmClearTitle">
+      <div class="modal-head">
+        <h2 id="confirmClearTitle">Clear all history?</h2>
+        <button class="modal-close" id="confirmClearClose" aria-label="Close confirmation">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="modal-sub">This will permanently remove all saved typing test results from your browser. This action cannot be undone.</p>
+      <div class="modal-foot confirm-foot">
+        <button class="btn btn-ghost" id="confirmClearCancel" type="button">Cancel</button>
+        <button class="btn btn-danger" id="confirmClearConfirm" type="button">Clear all history</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/wordList.js"></script>
+  <script src="js/typingCalculations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/exportCSV.js"></script>
+  <script src="js/typingTest.js"></script>
+  <script src="js/results.js"></script>
+  <script src="js/history.js"></script>
+  <script src="js/designs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
